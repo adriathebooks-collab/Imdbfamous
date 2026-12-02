@@ -121,7 +121,7 @@ function render(){
   $("grid").innerHTML=f.length?f.map(x=>{
     const h=hue(x[0]),pre=tab==="prevenda",k=slug(x[0]);
     const ctl=assets&&db?`<label class="up-l">📷 ${posters[k]?"Trocar":"Enviar"} pôster<input class="up" data-k="${k}" type="file" accept="image/*" hidden></label>${posters[k]?`<button class="rm" data-k="${k}">Remover pôster</button>`:""}`:"";
-    const rate=pre?`<span class="rate">📅 <b>${x[2]}</b></span>`:"";
+    const rate="";
     const btn=tab==="cartaz"?`<button class="btn" data-m="Sessões de ${x[0]} em breve">Ver sessões</button>`:
       pre?`<button class="btn pre" data-m="Pré-venda de ${x[0]} registrada!">Comprar pré-venda</button>`:
       `<button class="btn" data-m="${x[0]} adicionada à sua lista">+ Minha lista</button>`;
